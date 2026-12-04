@@ -59,6 +59,7 @@ public class Treino2 {
 				System.out.print(matriz[i][j] + " ");
 			}
 			System.out.println();
+			System.out.println("Treino2.exibirMatriz()");
 		}
 	}
 
