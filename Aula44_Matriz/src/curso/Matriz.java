@@ -63,6 +63,7 @@ public class Matriz {
 				System.out.print(alinhar[i][j] + "\t");
 			}
 			System.out.println();
+			
 		}
 		
 	}
