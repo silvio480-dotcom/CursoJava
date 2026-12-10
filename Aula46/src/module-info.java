@@ -4,5 +4,5 @@
 /**
  * 
  */
-module Aula46 {
+module Aula46 { requires java.desktop; 
 }
