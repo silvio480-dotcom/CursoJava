@@ -20,11 +20,12 @@ public class Principal {
 
 		ContaBancaria cont2 = new ContaBancaria();
 		
-		cont.nome = "cida";
-		cont.numeroDaCont = "2";
-		cont.agencia = "01";
-		cont.saldo = 15000.0;
-		
+		cont2.nome = "cida";
+		cont2.numeroDaCont = "2";
+		cont2.agencia = "01";
+		cont2.saldo = 15000.0;
+		 
+		System.out.println("Nome: "+ cont.nome);
 
 	}
 
