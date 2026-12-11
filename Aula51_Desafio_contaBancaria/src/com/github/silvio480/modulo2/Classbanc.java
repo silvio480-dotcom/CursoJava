@@ -24,28 +24,70 @@ public class Classbanc {
 	public void setnumeroDaconta(String numeroDaconta) {
 		this.numeroDaConta = numeroDaconta;
 	}
+
 	public String getnumeroDaconta() {
-		return numeroDaConta; 
+		return numeroDaConta;
 	}
-	// Agencia 
-	public void setAgencia (String agencia) {
-		this.agencia = agencia; 
+
+	// Agencia
+	public void setAgencia(String agencia) {
+		this.agencia = agencia;
 	}
-	public String getAgencia () {
-		return agencia ; 
+
+	public String getAgencia() {
+		return agencia;
 	}
-	// Double 
-	public void setSaldo (double saldo) {
-		this.saldo = saldo ; 
+
+	// Double
+	public void setSaldo(double saldo) {
+		this.saldo = saldo;
 	}
-	public double getSaldo () {
-		return saldo; 
+
+	public double getSaldo() {
+		return saldo;
 	}
-	// Ativo 
-	public void setAtivo (Boolean ativo) {
-		this.ativo = ativo; 
+
+	// Boolean Ativo
+	public void setAtivo(Boolean ativo) {
+		this.ativo = ativo;
 	}
-	public Boolean getAtivo () {  
-		return ativo ; 
+
+	public Boolean isAtivo() {
+		return ativo;
 	}
+
+	// Nosso métodos
+
+	public void depositar(double valor) {
+		if (valor <= 0) {
+			System.out.println("\nValor para deposito invalido! ");
+			return;
+		}
+		if (!ativo) {
+			System.out.println("Conta inativa! ");
+			return;
+		}
+		saldo = saldo + valor;
+
+	}
+
+	public void sacar(double valor) {
+		if (valor <= 0) {
+			System.out.println("Valor de saque invalido! ");
+			return;
+		}
+		if (saldo < valor) {
+			System.out.println("Saldo insufuciante");
+			return; 
+		}
+
+		if (!ativo) {
+			System.out.println("Conta inativa! ");
+			return;
+		}
+
+		saldo = saldo - valor;
+
+	}
+
 }

@@ -8,18 +8,29 @@ public class Appbanc {
 		
 		Classbanc ct = new Classbanc(); 
 		
+		// Setters - Set valores 
+		
 		ct.setnome("Silvio");
 		ct.setnumeroDaconta("01");
 		ct.setAgencia("006");
-		ct.setSaldo(100000.00);
+		ct.setSaldo(2500);
 		ct.setAtivo(true);
 		
+		// Getters - Pegar os Valores 
 		
 		System.out.println("Nome: "+ ct.getnome());
 		System.out.println("Numero Da Conta: "+ ct.getnumeroDaconta());
 		System.out.println("Agencia: "+ct.getAgencia() );
 		System.out.println("Saldo: "+ct.getSaldo() );
-		System.out.println("Ativo: "+ct.getAtivo() );
+		System.out.println("Ativo: "+ct.isAtivo() );
+		
+		// depositando valor na conta 
+		
+		//ct.depositar( 1000); 
+		//System.out.println("\nNovo Saldo: "+ct.getSaldo() );
+		
+		ct.sacar(-500);
+		System.out.println("Saldo da conta apos saque: "+ct.getSaldo());
 	}
 	
 	
