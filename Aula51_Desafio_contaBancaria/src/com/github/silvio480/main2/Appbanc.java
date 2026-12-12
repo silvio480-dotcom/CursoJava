@@ -6,15 +6,17 @@ public class Appbanc {
 
 	public static void main(String[] args) {
 		
-		Classbanc ct = new Classbanc(); 
+		//Classbanc ct = new Classbanc("Silvio"); 
+		//Classbanc ct = new Classbanc(); 
+		  Classbanc ct = new Classbanc("Silvio", "01", "006",2500, true);  
 		
 		// Setters - Set valores 
 		
-		ct.setnome("Silvio");
+		/*ct.setnome("Silvio");
 		ct.setnumeroDaconta("01");
 		ct.setAgencia("006");
 		ct.setSaldo(2500);
-		ct.setAtivo(true);
+		ct.setAtivo(true);*/
 		
 		// Getters - Pegar os Valores 
 		
@@ -29,7 +31,8 @@ public class Appbanc {
 		//ct.depositar( 1000); 
 		//System.out.println("\nNovo Saldo: "+ct.getSaldo() );
 		
-		ct.sacar(-500);
+		System.out.println("\nSaldo");
+		ct.sacar(500);
 		System.out.println("Saldo da conta apos saque: "+ct.getSaldo());
 	}
 	

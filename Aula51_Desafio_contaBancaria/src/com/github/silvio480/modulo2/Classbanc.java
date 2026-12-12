@@ -9,7 +9,34 @@ public class Classbanc {
 	private String numeroDaConta;
 	private String agencia;
 	private double saldo;
-	private Boolean ativo;
+	private boolean ativo;
+
+	// Contrutores padrao modificador de acesso - Não tem tipo - classe
+
+	public Classbanc() {
+	}
+
+	public Classbanc(String nome) {
+		this.nome = nome;
+	}
+	   
+	
+   public Classbanc(String nome, String numeroDaConta, String agencia) {
+		super();
+		this.nome = nome;
+		this.numeroDaConta = numeroDaConta;
+		this.agencia = agencia;
+	}
+
+   // Sobre carga de construtor - assinatura 
+	public Classbanc(String nome, String numeroDaConta, String agencia, double saldo, Boolean ativo) {
+		
+		this.nome = nome;
+		this.numeroDaConta = numeroDaConta;
+		this.agencia = agencia;
+		this.saldo = saldo;
+		this.ativo = ativo;
+	}
 
 	// nome
 	public void setnome(String nome) {
@@ -52,7 +79,7 @@ public class Classbanc {
 		this.ativo = ativo;
 	}
 
-	public Boolean isAtivo() {
+	public boolean isAtivo() {
 		return ativo;
 	}
 
@@ -78,7 +105,7 @@ public class Classbanc {
 		}
 		if (saldo < valor) {
 			System.out.println("Saldo insufuciante");
-			return; 
+			return;
 		}
 
 		if (!ativo) {
