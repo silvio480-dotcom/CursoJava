@@ -1,8 +1,8 @@
 # ☕ Estudos de Java e Orientação a Objetos | Curso Cida Castello
 
-![Java](https://shields.io)
-![Eclipse](https://shields.io)
-![Status](https://shields.io)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen?style=for-the-badge)
 
 Repositório criado para documentar minha jornada de aprendizado e consolidar a prática com códigos-fonte, exercícios resolvidos e desafios desenvolvidos durante o **Curso de Java para Iniciantes**, ministrado pela professora **Aparecida (Cida) Castello**.
 
